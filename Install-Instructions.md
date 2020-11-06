@@ -1,6 +1,6 @@
-# How to install MEDSN Client
+# How to install MEDSN Server
 
-The MEDSN Client runs on Java, and you need to have Java installed on your computer before running. (make sure you have the newest version).
+The MEDSN Server runs on Java, and you need to have Java installed on your computer before running. (make sure you have the newest version).
 
 ***
 
