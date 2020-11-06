@@ -15,7 +15,7 @@ The MEDSN Server runs on Java, and you need to have Java installed on your compu
 
 ***
 
-**MEDSN Client Installation:**
+**MEDSN Server Installation:**
 
 1. [Download the compiled program from Dropbox.](https://www.dropbox.com/s/bewktvp3wuvsgxa/MEDSN%20Server.zip?dl=0)
 
